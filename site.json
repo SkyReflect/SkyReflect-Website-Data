@@ -1,0 +1,317 @@
+{
+  "serverIp": "play.skyreflect.hu",
+  "links": {
+    "discord": "https://discord.gg/8uGUZRe",
+    "email": "info@skyreflect.hu",
+    "facebook": "https://www.facebook.com/reflectmc",
+    "instagram": "https://www.instagram.com/skyreflect_minecraft/",
+    "shop": "http://bolt.skyreflect.hu/"
+  },
+  "copy": {
+    "welcome": "Üdvözlünk a SkyReflect oldalán!",
+    "welcomeSub": "Nézz szét weboldalunkon további információkért",
+    "joinTitle": "Csatlakozz már ma!",
+    "joinDiscord": "Discord szerverünkön rengeteg információt találhattok.",
+    "joinButton": "Csatlakozz most!",
+    "support": "Támogass minket!",
+    "playersBefore": "Csatlakozz a további",
+    "playersAfter": "játékoshoz a {serverIp} szerveren!",
+    "lobby": "Szerverünk átalakult lobby szerverré, hogy rengeteg minigame-mel és szerverrel szolgálhassunk nektek.",
+    "motd": "SkyPvP · FullPvP · Event · Survival",
+    "facebookName": "reflectmc",
+    "instagramName": "skyreflect_minecraft"
+  },
+  "modes": [
+    {
+      "key": "skypvp",
+      "name": "SkyPvP x SkyMobs",
+      "summary": "A játékosokon kívül, egyedi szörnyekkel és bossokkal küzdhettek meg, akiktől értékes jutalmakat kaphattok.",
+      "intro": [
+        "Egy szerver, ami úgy lett összerakva, hogy megunhatatlan és élvezetes játékmenetet biztosít órákon keresztül! Visszahozza az eredeti SkyMobs élményt, és kihívást biztosít az azt keresőknek."
+      ],
+      "features": [
+        {
+          "label": "Skymobs",
+          "text": "A szerver szigetein különböző erősségű mobokkal küzdhettek."
+        },
+        {
+          "label": "Ládák",
+          "text": "A szerveren található ládákból különböző fegyverek nyithatók."
+        },
+        {
+          "label": "Szerencsekerék",
+          "text": "A szerencsekerékből különleges itemeket szerezhettek."
+        },
+        {
+          "label": "Egyedi fegyverek",
+          "text": "A szerveren különböző erősségű fegyverek találhatóak."
+        }
+      ],
+      "image": "/img/home/skypvp1.webp",
+      "accent": "#5fe0d6"
+    },
+    {
+      "key": "fullpvp",
+      "name": "FullPvP",
+      "summary": "Küzdj meg minden rangért és itemért. Ez a szerver nem kegyelmez!",
+      "intro": [
+        "Egy szerver, ami úgy lett összerakva, hogy megunhatatlan és élvezetes játékmenetet biztosítson órákon keresztül!"
+      ],
+      "features": [
+        {
+          "label": "SkyReflect színvonal",
+          "text": "Egyedi receptek és itemek."
+        },
+        {
+          "label": "Ládák",
+          "text": "A szerveren található ládákból különböző fegyverek nyithatók."
+        },
+        {
+          "label": "Egyedi kitek",
+          "text": "A szerveren számos egyedi kit van."
+        },
+        {
+          "label": "Itemek",
+          "text": "A szerver tele van egyedi itemekkel és fegyverekkel / páncélokkal."
+        }
+      ],
+      "image": "/img/blog/fullpvp3.webp",
+      "accent": "#ff6b5b"
+    },
+    {
+      "key": "event",
+      "name": "Event szerver",
+      "summary": "Ezen a szerveren időszakosan különböző eventeken vehettek részt különféle jutalmakért cserébe.",
+      "intro": [
+        "Ezen a szerveren időszakosan különböző eventeken vehettek részt különféle jutalmakért cserébe. Folyamatosan figyeljétek Discord szerverünket, ahol a legfrissebb infókkal szolgálunk nektek.",
+        "Mindenkinek sok szerencsét az elkövetkezendő eventekhez."
+      ],
+      "features": [
+        {
+          "label": "SkyReflect színvonal",
+          "text": "Friss pluginok és designos megoldás."
+        },
+        {
+          "label": "Telkek",
+          "text": "Telkeket kérhetsz le, ahol építhetsz WorldEdittel vagy anélkül is."
+        },
+        {
+          "label": "Egyedi eventek",
+          "text": "Soha nem látott építész és más eventek."
+        }
+      ],
+      "image": "/img/blog/event2.webp",
+      "accent": "#e8d43e"
+    },
+    {
+      "key": "survival",
+      "name": "Survival szerver",
+      "summary": "Full vanilla survival. Éld túl és uralkodj!",
+      "intro": [
+        "Egy túlélő szerver, ahol a SkyReflect ellenére semmi extra nincs!"
+      ],
+      "features": [
+        {
+          "label": "Játékmód",
+          "text": "Csak a színtiszta túlélő világ!"
+        },
+        {
+          "label": "Verzió",
+          "text": "Erre a szerverre csak 1.16.5 Vanilla-val lehet csatlakozni."
+        },
+        {
+          "label": "Levédés",
+          "text": "A szerveren egyedi levédő rendszer működik: /levedes-craft"
+        },
+        {
+          "label": "Halál",
+          "text": "Halálodkor a cuccaid egy „Angyalládába” kerülnek, amit 3 napig csak te szedhetsz fel."
+        }
+      ],
+      "image": "/img/survival1.webp",
+      "accent": "#7ed957"
+    }
+  ],
+  "extras": [
+    {
+      "label": "Szerencsekerék",
+      "text": "SkyMobs szerverünk talán legikonikusabb eleme a szerencsekerék, amiből akár VIP rangot is pörgethettek."
+    },
+    {
+      "label": "Egyedi suffixek",
+      "text": "Szerverünkön az elit rang vagy a jog megvásárlásával egyedi suffixet állíthattok be magatoknak."
+    },
+    {
+      "label": "Elrejtett kincsek & easter eggek",
+      "text": "A pályán sok kincset rejtettünk el, aminek összegyűjtésével jutalmakat kaphattok."
+    }
+  ],
+  "team": [
+    {
+      "name": "Dani101Dani",
+      "role": "Tulajdonos",
+      "color": "#ff5555",
+      "discord": "https://discord.com/users/293855748847435776"
+    },
+    {
+      "name": "Perwollnt",
+      "role": "Admin",
+      "color": "#ffaa00",
+      "discord": ""
+    }
+  ],
+  "about": {
+    "owner": {
+      "name": "Dani101Dani",
+      "title": "Tulajdonos",
+      "role": "Rendszergazda",
+      "quote": "Egy Minecraft szerver fenntartása nem olyan egyszerű, mint ahogy azt mindenki hiszi. Itt sok-sok emberrel kell foglalkozni. Van, hogy egyidejűleg, és mindenki megköveteli, hogy megfeleljen a saját elvárásainak. Én próbálok mindent megtenni a játékosokért, hogy maximálisan tudják élvezni a szerver nyújtotta lehetőségeket, amit lassan egy éve fejlesztgetek.",
+      "duties": [
+        "Szerver(ek) működtetése és naprakészen tartása",
+        "Új konfigurációk készítése és a meglévők fejlesztése/frissítése",
+        "Szervervédelem tökéletesítése",
+        "Új, leendő és meglévő csapattagok kiképzése, felügyelése",
+        "Moderátori feladatkör 120% ellátása"
+      ],
+      "goalTitle": "Mi a célom?",
+      "goal": "A szerver folyamatos fejlesztése és hosszútávú üzemeltetése. Egy mindenki számára élvezhető szervert létrehozni, ahol minden korosztály megtalálja a szerver szépségét. Szeretnék nagy játékosbázist, akik mind pozitív véleménnyel vannak a szervert illetően.",
+      "image": "/img/gallery/god.webp",
+      "caption": "A Tulaj"
+    },
+    "team": {
+      "title": "Csapatunk",
+      "quote": "Egy szervert vezetni, moderálni nem is olyan könnyű feladat, mindenkinek azonnal válaszolni, odafigyelni a játékosokra, csalókat keresni elég megerőltető lehet. Mivel mi vagyunk az első benyomás a szerverre érkező játékosokban, ezért mindig kedvesnek kell lennünk, és a rossz napok nincsenek megengedve!",
+      "dutiesTitle": "Mi a dolgunk?",
+      "duties": [
+        "Szerverfejlesztésben való besegítés, hibák keresése, ötletelés",
+        "Csapatunk egyben tartása és egy baráti közösség létrehozása",
+        "Játékosok segítése, moderálása, szankcionálása"
+      ],
+      "goalTitle": "Mi a célunk?",
+      "goal": "Legfőbb célunk, hogy ebben a szakmában a lehető legjobbak legyünk, és ne hagyjuk, hogy bármi is elvegye a kedvünket ettől. Mindenki igyekszik a legjobbat nyújtani, és reméljük, hogy jól érzed magad a szerveren!"
+    }
+  },
+  "faq": [
+    {
+      "q": "Mi a szerver lényege?",
+      "a": "{lobby}"
+    },
+    {
+      "q": "Ki a szerver tulajdonosa?",
+      "a": "Szerverünk tulajdonosa és konfigosa is Dani."
+    },
+    {
+      "q": "Lehet-e jelentkezni csapattagnak?",
+      "a": "TGF van rendszeresen, mindig bejelentjük. Egy jelentkezési lapot kell kitöltenetek, utána egy kötetlen beszélgetés következik a csapattal."
+    },
+    {
+      "q": "Mit hol találok?",
+      "a": "A szerveren minden viszonylag látható helyen van, és a moderátorok készen állnak segíteni a nap bármely pontjában."
+    },
+    {
+      "q": "Hol van Edward király kardja?",
+      "a": "Spawnon a lépcső felett szemben."
+    },
+    {
+      "q": "A moderátorok miért PvP-zhetnek, és miért vannak fent a toplistán?",
+      "a": "Mindenki PvP-zhet, amíg nincsenek olyan jogaik, amivel jogtalan előnyt szerezhetnek. Előzd meg őket, amikor nincsenek fent!"
+    },
+    {
+      "q": "Addolnak a modok?",
+      "a": "Nem. A moderátoroknak nincs joguk addolni!"
+    }
+  ],
+  "islands": [
+    {
+      "src": "/img/home/lava.webp",
+      "caption": "Láva sziget"
+    },
+    {
+      "src": "/img/home/villam.webp",
+      "caption": "Villám sziget"
+    },
+    {
+      "src": "/img/home/abawuwu.webp",
+      "caption": "Abawuwu szigete"
+    },
+    {
+      "src": "/img/home/toxic.webp",
+      "caption": "Kincsesláda"
+    },
+    {
+      "src": "/img/home/jeg.webp",
+      "caption": "Jégsárkány szigete"
+    },
+    {
+      "src": "/img/home/ejmap.webp",
+      "caption": "Map"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/img/gallery/team.webp",
+      "caption": "Survival szerver"
+    },
+    {
+      "src": "/img/gallery/fullpvp3.webp",
+      "caption": "Fullpvp"
+    },
+    {
+      "src": "/img/skinek/love.webp",
+      "caption": "Lobby játékok"
+    },
+    {
+      "src": "/img/gallery/lobby_map.webp",
+      "caption": "Lobby"
+    },
+    {
+      "src": "/img/gallery/kocsma.webp",
+      "caption": "Vezetőségi megbeszélés"
+    },
+    {
+      "src": "/img/gallery/event.webp",
+      "caption": "Kreatív szerver"
+    },
+    {
+      "src": "/img/gallery/map.webp",
+      "caption": "Pálya"
+    },
+    {
+      "src": "/img/gallery/szerverkep7.webp",
+      "caption": "Barlang"
+    },
+    {
+      "src": "/img/gallery/szerverkep8.webp",
+      "caption": "Gombasziget"
+    },
+    {
+      "src": "/img/gallery/szerverkep1.webp",
+      "caption": "Ian & Ryan szigete"
+    },
+    {
+      "src": "/img/gallery/szerverkep9.webp",
+      "caption": "Villámsziget"
+    },
+    {
+      "src": "/img/gallery/szerverkep3.webp",
+      "caption": "Nethersziget"
+    },
+    {
+      "src": "/img/gallery/szerverkep10.webp",
+      "caption": "Spawn"
+    },
+    {
+      "src": "/img/gallery/aboutus_trio.webp",
+      "caption": "Among Us"
+    },
+    {
+      "src": "/img/gallery/god.webp",
+      "caption": "A Tulaj"
+    }
+  ],
+  "splashes": [
+    "SkyPvP extrákkal!",
+    "Csatlakozz már ma!",
+    "Éld túl és uralkodj!"
+  ]
+}
